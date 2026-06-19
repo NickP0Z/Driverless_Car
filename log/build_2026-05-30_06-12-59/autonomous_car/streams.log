@@ -1,0 +1,51 @@
+[1.350s] Invoking command in '/home/ubuntu/ros2_ws/src/autonomous_car': PYTHONPATH=/home/ubuntu/ros2_ws/build/autonomous_car/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_car build --build-base /home/ubuntu/ros2_ws/build/autonomous_car/build install --record /home/ubuntu/ros2_ws/build/autonomous_car/install.log --single-version-externally-managed install_data
+[1.749s] running egg_info
+[1.749s] creating ../../build/autonomous_car/autonomous_car.egg-info
+[1.777s] writing ../../build/autonomous_car/autonomous_car.egg-info/PKG-INFO
+[1.778s] writing dependency_links to ../../build/autonomous_car/autonomous_car.egg-info/dependency_links.txt
+[1.778s] writing entry points to ../../build/autonomous_car/autonomous_car.egg-info/entry_points.txt
+[1.778s] writing requirements to ../../build/autonomous_car/autonomous_car.egg-info/requires.txt
+[1.779s] writing top-level names to ../../build/autonomous_car/autonomous_car.egg-info/top_level.txt
+[1.779s] writing manifest file '../../build/autonomous_car/autonomous_car.egg-info/SOURCES.txt'
+[1.837s] reading manifest file '../../build/autonomous_car/autonomous_car.egg-info/SOURCES.txt'
+[1.838s] writing manifest file '../../build/autonomous_car/autonomous_car.egg-info/SOURCES.txt'
+[1.838s] running build
+[1.839s] running build_py
+[1.839s] creating /home/ubuntu/ros2_ws/build/autonomous_car/build
+[1.839s] creating /home/ubuntu/ros2_ws/build/autonomous_car/build/lib
+[1.839s] creating /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car
+[1.839s] copying autonomous_car/dial_throttle.py -> /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car
+[1.839s] copying autonomous_car/car_controller.py -> /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car
+[1.839s] copying autonomous_car/__init__.py -> /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car
+[1.840s] copying autonomous_car/dial_steering.py -> /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car
+[1.840s] copying autonomous_car/stream_throttle.py -> /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car
+[1.840s] copying autonomous_car/calibrate_esc.py -> /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car
+[1.840s] running install
+[1.850s] running install_lib
+[1.880s] creating /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car
+[1.880s] copying /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car/dial_throttle.py -> /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car
+[1.881s] copying /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car/car_controller.py -> /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car
+[1.881s] copying /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car/__init__.py -> /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car
+[1.881s] copying /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car/dial_steering.py -> /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car
+[1.881s] copying /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car/stream_throttle.py -> /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car
+[1.881s] copying /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car/calibrate_esc.py -> /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car
+[1.881s] byte-compiling /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car/dial_throttle.py to dial_throttle.cpython-312.pyc
+[1.883s] byte-compiling /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car/car_controller.py to car_controller.cpython-312.pyc
+[1.885s] byte-compiling /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car/__init__.py to __init__.cpython-312.pyc
+[1.885s] byte-compiling /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car/dial_steering.py to dial_steering.cpython-312.pyc
+[1.886s] byte-compiling /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car/stream_throttle.py to stream_throttle.cpython-312.pyc
+[1.887s] byte-compiling /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car/calibrate_esc.py to calibrate_esc.cpython-312.pyc
+[1.888s] running install_data
+[1.888s] creating /home/ubuntu/ros2_ws/install/autonomous_car/share/ament_index
+[1.888s] creating /home/ubuntu/ros2_ws/install/autonomous_car/share/ament_index/resource_index
+[1.888s] creating /home/ubuntu/ros2_ws/install/autonomous_car/share/ament_index/resource_index/packages
+[1.889s] copying resource/autonomous_car -> /home/ubuntu/ros2_ws/install/autonomous_car/share/ament_index/resource_index/packages
+[1.889s] copying package.xml -> /home/ubuntu/ros2_ws/install/autonomous_car/share/autonomous_car
+[1.889s] creating /home/ubuntu/ros2_ws/install/autonomous_car/share/autonomous_car/launch
+[1.889s] copying launch/slam_launch.py -> /home/ubuntu/ros2_ws/install/autonomous_car/share/autonomous_car/launch
+[1.889s] running install_egg_info
+[1.922s] Copying ../../build/autonomous_car/autonomous_car.egg-info to /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car-0.0.0-py3.12.egg-info
+[1.923s] running install_scripts
+[2.132s] Installing car_controller script to /home/ubuntu/ros2_ws/install/autonomous_car/lib/autonomous_car
+[2.133s] writing list of installed files to '/home/ubuntu/ros2_ws/build/autonomous_car/install.log'
+[2.247s] Invoked command in '/home/ubuntu/ros2_ws/src/autonomous_car' returned '0': PYTHONPATH=/home/ubuntu/ros2_ws/build/autonomous_car/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_car build --build-base /home/ubuntu/ros2_ws/build/autonomous_car/build install --record /home/ubuntu/ros2_ws/build/autonomous_car/install.log --single-version-externally-managed install_data

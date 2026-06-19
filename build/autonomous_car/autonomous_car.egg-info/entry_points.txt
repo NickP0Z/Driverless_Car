@@ -1,0 +1,3 @@
+[console_scripts]
+camera_streamer = autonomous_car.camera_streamer:main
+car_controller = autonomous_car.car_controller:main

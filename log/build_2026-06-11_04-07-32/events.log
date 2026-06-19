@@ -1,0 +1,87 @@
+[0.000000] (-) TimerEvent: {}
+[0.000604] (-) JobUnselected: {'identifier': 'ldlidar_stl_ros2'}
+[0.001061] (autonomous_car) JobQueued: {'identifier': 'autonomous_car', 'dependencies': OrderedDict()}
+[0.001116] (autonomous_car) JobStarted: {'identifier': 'autonomous_car'}
+[0.099646] (-) TimerEvent: {}
+[0.200246] (-) TimerEvent: {}
+[0.300775] (-) TimerEvent: {}
+[0.401485] (-) TimerEvent: {}
+[0.501997] (-) TimerEvent: {}
+[0.602610] (-) TimerEvent: {}
+[0.703284] (-) TimerEvent: {}
+[0.803992] (-) TimerEvent: {}
+[0.904670] (-) TimerEvent: {}
+[1.005325] (-) TimerEvent: {}
+[1.105952] (-) TimerEvent: {}
+[1.206543] (-) TimerEvent: {}
+[1.307016] (-) TimerEvent: {}
+[1.407717] (-) TimerEvent: {}
+[1.508054] (-) TimerEvent: {}
+[1.608437] (-) TimerEvent: {}
+[1.708910] (-) TimerEvent: {}
+[1.804509] (autonomous_car) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/autonomous_car', 'build', '--build-base', '/home/ubuntu/ros2_ws/build/autonomous_car/build', 'install', '--record', '/home/ubuntu/ros2_ws/build/autonomous_car/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/ubuntu/ros2_ws/src/autonomous_car', 'env': {'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'SSH_CLIENT': '192.168.1.180 54651 22', 'XDG_SESSION_TYPE': 'tty', 'GIT_ASKPASS': '/home/ubuntu/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'BROWSER': '/home/ubuntu/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/helpers/browser.sh', 'HOME': '/home/ubuntu', 'OLDPWD': '/home/ubuntu/ros2_ws', 'TERM_PROGRAM_VERSION': '1.124.0', 'VSCODE_IPC_HOOK_CLI': '/run/user/1000/vscode-ipc-9155ed7d-8670-47a6-915e-07ca823f8127.sock', 'ROS_PYTHON_VERSION': '3', 'VSCODE_GIT_ASKPASS_MAIN': '/home/ubuntu/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/home/ubuntu/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/node', 'BLINKA_FORCEBOARD': 'ORANGE_PI_5', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'BUNDLED_DEBUGPY_PATH': '/home/ubuntu/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'COLCON_PREFIX_PATH': '/home/ubuntu/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'CLAUDE_CODE_SSE_PORT': '35884', 'XDG_SESSION_CLASS': 'user', 'BLINKA_MCP2221': '0', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '1', 'PATH': '/home/ubuntu/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/ubuntu/.vscode-server/data/User/globalStorage/github.copilot-chat/copilotCli:/home/ubuntu/.vscode-server/cli/servers/Stable-1b50d58d73426c9171299ec4037d01365d995b78/server/bin/remote-cli:/home/ubuntu/.local/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ubuntu/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/bundled/scripts/noConfigScripts', 'XDG_RUNTIME_DIR': '/run/user/1000', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/ubuntu/.vscode-server/extensions/ms-python.debugpy-2026.6.0-linux-arm64/.noConfigDebugAdapterEndpoints/endpoint-ef92c1c957f95bdc.txt', 'LANG': 'C.UTF-8', 'PYTHONSTARTUP': '/home/ubuntu/.vscode-server/data/User/workspaceStorage/6a5ccd62ed7b555022b3609df412cc1e/ms-python.python/pythonrc.py', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-8ef95ec280.sock', 'TERM_PROGRAM': 'vscode', 'AMENT_PREFIX_PATH': '/home/ubuntu/ros2_ws/install/autonomous_car:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'PWD': '/home/ubuntu/ros2_ws/build/autonomous_car', 'COPILOT_DEBUG_NONCE': '0edfbfe7beeafab135d9492811307a1a', 'SSH_CONNECTION': '192.168.1.180 54651 192.168.1.171 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/ros2_ws/build/autonomous_car/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages:/home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[1.813279] (-) TimerEvent: {}
+[1.913825] (-) TimerEvent: {}
+[2.014547] (-) TimerEvent: {}
+[2.115296] (-) TimerEvent: {}
+[2.205696] (autonomous_car) StdoutLine: {'line': b'running egg_info\n'}
+[2.206577] (autonomous_car) StdoutLine: {'line': b'creating ../../build/autonomous_car/autonomous_car.egg-info\n'}
+[2.215414] (-) TimerEvent: {}
+[2.231924] (autonomous_car) StdoutLine: {'line': b'writing ../../build/autonomous_car/autonomous_car.egg-info/PKG-INFO\n'}
+[2.232955] (autonomous_car) StdoutLine: {'line': b'writing dependency_links to ../../build/autonomous_car/autonomous_car.egg-info/dependency_links.txt\n'}
+[2.233639] (autonomous_car) StdoutLine: {'line': b'writing entry points to ../../build/autonomous_car/autonomous_car.egg-info/entry_points.txt\n'}
+[2.234138] (autonomous_car) StdoutLine: {'line': b'writing requirements to ../../build/autonomous_car/autonomous_car.egg-info/requires.txt\n'}
+[2.234815] (autonomous_car) StdoutLine: {'line': b'writing top-level names to ../../build/autonomous_car/autonomous_car.egg-info/top_level.txt\n'}
+[2.235336] (autonomous_car) StdoutLine: {'line': b"writing manifest file '../../build/autonomous_car/autonomous_car.egg-info/SOURCES.txt'\n"}
+[2.286129] (autonomous_car) StdoutLine: {'line': b"reading manifest file '../../build/autonomous_car/autonomous_car.egg-info/SOURCES.txt'\n"}
+[2.287243] (autonomous_car) StdoutLine: {'line': b"writing manifest file '../../build/autonomous_car/autonomous_car.egg-info/SOURCES.txt'\n"}
+[2.288307] (autonomous_car) StdoutLine: {'line': b'running build\n'}
+[2.288950] (autonomous_car) StdoutLine: {'line': b'running build_py\n'}
+[2.289482] (autonomous_car) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/build/autonomous_car/build\n'}
+[2.289967] (autonomous_car) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/build/autonomous_car/build/lib\n'}
+[2.290470] (autonomous_car) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car\n'}
+[2.290941] (autonomous_car) StdoutLine: {'line': b'copying autonomous_car/dial_throttle.py -> /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car\n'}
+[2.291397] (autonomous_car) StdoutLine: {'line': b'copying autonomous_car/car_controller.py -> /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car\n'}
+[2.292060] (autonomous_car) StdoutLine: {'line': b'copying autonomous_car/__init__.py -> /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car\n'}
+[2.292589] (autonomous_car) StdoutLine: {'line': b'copying autonomous_car/dial_steering.py -> /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car\n'}
+[2.293042] (autonomous_car) StdoutLine: {'line': b'copying autonomous_car/stream_throttle.py -> /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car\n'}
+[2.293496] (autonomous_car) StdoutLine: {'line': b'copying autonomous_car/camera_streamer.py -> /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car\n'}
+[2.293948] (autonomous_car) StdoutLine: {'line': b'copying autonomous_car/calibrate_esc.py -> /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car\n'}
+[2.294465] (autonomous_car) StdoutLine: {'line': b'running install\n'}
+[2.298723] (autonomous_car) StdoutLine: {'line': b'running install_lib\n'}
+[2.315532] (-) TimerEvent: {}
+[2.325629] (autonomous_car) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car\n'}
+[2.326347] (autonomous_car) StdoutLine: {'line': b'copying /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car/dial_throttle.py -> /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car\n'}
+[2.326987] (autonomous_car) StdoutLine: {'line': b'copying /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car/car_controller.py -> /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car\n'}
+[2.327500] (autonomous_car) StdoutLine: {'line': b'copying /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car/__init__.py -> /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car\n'}
+[2.327984] (autonomous_car) StdoutLine: {'line': b'copying /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car/dial_steering.py -> /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car\n'}
+[2.328493] (autonomous_car) StdoutLine: {'line': b'copying /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car/stream_throttle.py -> /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car\n'}
+[2.328973] (autonomous_car) StdoutLine: {'line': b'copying /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car/camera_streamer.py -> /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car\n'}
+[2.329431] (autonomous_car) StdoutLine: {'line': b'copying /home/ubuntu/ros2_ws/build/autonomous_car/build/lib/autonomous_car/calibrate_esc.py -> /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car\n'}
+[2.329917] (autonomous_car) StdoutLine: {'line': b'byte-compiling /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car/dial_throttle.py to dial_throttle.cpython-312.pyc\n'}
+[2.330397] (autonomous_car) StdoutLine: {'line': b'byte-compiling /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car/car_controller.py to car_controller.cpython-312.pyc\n'}
+[2.330886] (autonomous_car) StdoutLine: {'line': b'byte-compiling /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car/__init__.py to __init__.cpython-312.pyc\n'}
+[2.331350] (autonomous_car) StdoutLine: {'line': b'byte-compiling /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car/dial_steering.py to dial_steering.cpython-312.pyc\n'}
+[2.331849] (autonomous_car) StdoutLine: {'line': b'byte-compiling /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car/stream_throttle.py to stream_throttle.cpython-312.pyc\n'}
+[2.332318] (autonomous_car) StdoutLine: {'line': b'byte-compiling /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car/camera_streamer.py to camera_streamer.cpython-312.pyc\n'}
+[2.333594] (autonomous_car) StdoutLine: {'line': b'byte-compiling /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car/calibrate_esc.py to calibrate_esc.cpython-312.pyc\n'}
+[2.334483] (autonomous_car) StdoutLine: {'line': b'running install_data\n'}
+[2.335115] (autonomous_car) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/autonomous_car/share/ament_index\n'}
+[2.335644] (autonomous_car) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/autonomous_car/share/ament_index/resource_index\n'}
+[2.336098] (autonomous_car) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/autonomous_car/share/ament_index/resource_index/packages\n'}
+[2.336554] (autonomous_car) StdoutLine: {'line': b'copying resource/autonomous_car -> /home/ubuntu/ros2_ws/install/autonomous_car/share/ament_index/resource_index/packages\n'}
+[2.337007] (autonomous_car) StdoutLine: {'line': b'copying package.xml -> /home/ubuntu/ros2_ws/install/autonomous_car/share/autonomous_car\n'}
+[2.337459] (autonomous_car) StdoutLine: {'line': b'creating /home/ubuntu/ros2_ws/install/autonomous_car/share/autonomous_car/launch\n'}
+[2.337911] (autonomous_car) StdoutLine: {'line': b'copying launch/slam_launch.py -> /home/ubuntu/ros2_ws/install/autonomous_car/share/autonomous_car/launch\n'}
+[2.338404] (autonomous_car) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.364063] (autonomous_car) StdoutLine: {'line': b'Copying ../../build/autonomous_car/autonomous_car.egg-info to /home/ubuntu/ros2_ws/install/autonomous_car/lib/python3.12/site-packages/autonomous_car-0.0.0-py3.12.egg-info\n'}
+[2.365317] (autonomous_car) StdoutLine: {'line': b'running install_scripts\n'}
+[2.415753] (-) TimerEvent: {}
+[2.516437] (-) TimerEvent: {}
+[2.548013] (autonomous_car) StdoutLine: {'line': b'Installing camera_streamer script to /home/ubuntu/ros2_ws/install/autonomous_car/lib/autonomous_car\n'}
+[2.548845] (autonomous_car) StdoutLine: {'line': b'Installing car_controller script to /home/ubuntu/ros2_ws/install/autonomous_car/lib/autonomous_car\n'}
+[2.549353] (autonomous_car) StdoutLine: {'line': b"writing list of installed files to '/home/ubuntu/ros2_ws/build/autonomous_car/install.log'\n"}
+[2.612973] (autonomous_car) CommandEnded: {'returncode': 0}
+[2.616561] (-) TimerEvent: {}
+[2.658539] (autonomous_car) JobEnded: {'identifier': 'autonomous_car', 'rc': 0}
+[2.660610] (-) EventReactorShutdown: {}
